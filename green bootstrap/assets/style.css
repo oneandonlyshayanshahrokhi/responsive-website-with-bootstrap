@@ -58,7 +58,7 @@
 .navbar-nav li a{
     text-decoration: none;
     color: #333;
-    font-size: 15px;
+    font-size: 13px;
     transition-duration: 200ms;
 }
 .navbar-nav li:hover a{
@@ -197,19 +197,12 @@ padding-top: 0.2%;
 
 .aboutus{
     width: 100%;
-    position: absolute;
-    right: 30%;
+   
 }
 
 .second-paragraph{
     position: relative;
 }
-
-.social{
-    position: absolute;
-    right: -15%;
-}
-
 
 
 .one, .three{
@@ -343,17 +336,15 @@ padding-top: 0.2%;
 }
 }
 
-@media only screen and (min-width:768px) and (max-width:1515px){
+@media only screen and (min-width:768px) and (max-width:1024px){
     .navbar-nav li{
         padding-right: 0.2rem;
     }.navbar-brand{
         margin-right: 2.5rem;
     }.navbar-nav{
         margin-right: 0.5rem;
-    }.search{
-        margin-left: 10rem;
 
-}.fourth-last-pic{
+    }.fourth-last-pic{
     margin-right: 50%;
     margin-top: -14.1%;
 }.fifth-last-pic{
@@ -361,6 +352,10 @@ padding-top: 0.2%;
 
 }.second-header{
     height: 650px;
-}
 
+
+}.search{
+        display: none;
+
+}
 }
